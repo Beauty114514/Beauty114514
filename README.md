@@ -5,22 +5,10 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/Beauty114514?tab=followers">
-    <img src="https://img.shields.io/github/followers/Beauty114514?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0F172A&logo=github" alt="Followers"/>
-  </a>
-  <a href="https://github.com/Beauty114514/trierarch-app">
-    <img src="https://img.shields.io/github/stars/Beauty114514/trierarch-app?label=STARS&style=for-the-badge&color=FBBF24&labelColor=0F172A&logo=github" alt="Stars"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Beauty114514&color=818CF8&labelColor=0F172A&style=for-the-badge&label=VIEWS" alt="Profile views"/>
-</div>
-
-<br>
-
-<div align="center">
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </div>
 
-## Hi, I'm Beauty 👋
+## Hi, I'm Beauty
 
 Just an interest-driven guy.
 
